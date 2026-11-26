@@ -1,0 +1,380 @@
+[gd_scene format=3 uid="uid://dojvguuwxtnr2"]
+
+[ext_resource type="Texture2D" uid="uid://rsum1op375x1" path="res://assets/Link/idle/frame_00_delay-0.1s.png" id="1_1p3q4"]
+[ext_resource type="Texture2D" uid="uid://lq3veaehx7gs" path="res://assets/Ice.webp" id="1_ojhys"]
+[ext_resource type="Texture2D" uid="uid://dyn2wu3jdrxok" path="res://assets/Link/idle/frame_01_delay-0.1s.png" id="2_ojhys"]
+[ext_resource type="Texture2D" uid="uid://ds5hfoqov5io8" path="res://assets/Link/idle/frame_02_delay-0.1s.png" id="3_1x1vw"]
+[ext_resource type="Texture2D" uid="uid://bvy7ixmygmqfp" path="res://assets/Link/idle/frame_03_delay-0.1s.png" id="4_37vx4"]
+[ext_resource type="Texture2D" uid="uid://dai1lofu43lbp" path="res://assets/Link/idle/frame_04_delay-0.1s.png" id="5_35sx6"]
+[ext_resource type="Texture2D" uid="uid://bcljeets74a2t" path="res://assets/Link/idle/frame_05_delay-0.1s.png" id="6_q3kxx"]
+[ext_resource type="Texture2D" uid="uid://uyhfn4hjh1h5" path="res://assets/Link/idle/frame_06_delay-0.1s.png" id="7_tq1pq"]
+[ext_resource type="Texture2D" uid="uid://bhbehnri7cwgh" path="res://assets/Link/idle/frame_07_delay-0.1s.png" id="8_t7hg7"]
+[ext_resource type="Texture2D" uid="uid://63d17p53p34q" path="res://assets/Link/idle/frame_08_delay-0.1s.png" id="9_xw6n8"]
+[ext_resource type="Texture2D" uid="uid://culi8f3p407fo" path="res://assets/Link/idle/frame_09_delay-0.1s.png" id="10_uqnhl"]
+[ext_resource type="Texture2D" uid="uid://cctpff5cxs0a6" path="res://assets/Link/idle/frame_10_delay-0.1s.png" id="11_jo5la"]
+[ext_resource type="Texture2D" uid="uid://dn0v3uxseh4cf" path="res://assets/Link/idle/frame_11_delay-0.1s.png" id="12_v1rna"]
+[ext_resource type="Texture2D" uid="uid://7t82xkljdfme" path="res://assets/Link/idle/frame_12_delay-0.1s.png" id="13_0aw2f"]
+[ext_resource type="Texture2D" uid="uid://d26lkmalcry07" path="res://assets/Link/idle/frame_13_delay-0.1s.png" id="14_4lf00"]
+[ext_resource type="Texture2D" uid="uid://ctgbptgxgdydi" path="res://assets/Link/idle/frame_14_delay-0.1s.png" id="15_40bsn"]
+[ext_resource type="Texture2D" uid="uid://cc1ad6gfmktlm" path="res://assets/Link/idle/frame_15_delay-0.1s.png" id="16_pwyd6"]
+[ext_resource type="Texture2D" uid="uid://coflto8dey4gp" path="res://assets/Link/idle/frame_16_delay-0.1s.png" id="17_qgq1v"]
+[ext_resource type="Texture2D" uid="uid://c21ea77mnxxc2" path="res://assets/Link/idle/frame_17_delay-0.1s.png" id="18_wgia7"]
+[ext_resource type="Texture2D" uid="uid://d1461f22uktss" path="res://assets/Link/idle/frame_18_delay-0.1s.png" id="19_p5l2e"]
+[ext_resource type="Texture2D" uid="uid://vq5rdhnkqi5j" path="res://assets/Link/run/frame_00_delay-0.1s.png" id="20_6a3qi"]
+[ext_resource type="Texture2D" uid="uid://coprtvvu4x2hg" path="res://assets/Link/run/frame_01_delay-0.1s.png" id="21_g44ds"]
+[ext_resource type="Texture2D" uid="uid://0gvxsn0s6054" path="res://assets/Link/run/frame_02_delay-0.1s.png" id="22_yt0xr"]
+[ext_resource type="Texture2D" uid="uid://df5ahloihpcjw" path="res://assets/Link/run/frame_03_delay-0.1s.png" id="23_2sgs5"]
+[ext_resource type="Texture2D" uid="uid://bk5gkxulgeqyy" path="res://assets/Link/run/frame_04_delay-0.1s.png" id="24_rny8u"]
+[ext_resource type="Texture2D" uid="uid://1xeqn8fjimaq" path="res://assets/Link/run/frame_05_delay-0.1s.png" id="25_8066j"]
+[ext_resource type="Texture2D" uid="uid://b0x1klh1wfyib" path="res://assets/Link/run/frame_06_delay-0.1s.png" id="26_g0ltj"]
+[ext_resource type="Texture2D" uid="uid://5mxcwjxkht5x" path="res://assets/Link/run/frame_07_delay-0.1s.png" id="27_rmhen"]
+[ext_resource type="Texture2D" uid="uid://7xqaorp3pbfa" path="res://assets/Link/run/frame_08_delay-0.1s.png" id="28_6215d"]
+[ext_resource type="Texture2D" uid="uid://5b7evsyedqjw" path="res://assets/Link/run/frame_09_delay-0.1s.png" id="29_02bdj"]
+[ext_resource type="Texture2D" uid="uid://blno6wfostbxl" path="res://assets/Link/run/frame_10_delay-0.1s.png" id="30_jjenq"]
+[ext_resource type="Texture2D" uid="uid://op5ae2k1enhq" path="res://assets/Link/run/frame_11_delay-0.1s.png" id="31_m7rhu"]
+[ext_resource type="Texture2D" uid="uid://bh0x26w808xyo" path="res://assets/Link/run/frame_12_delay-0.1s.png" id="32_h4pqp"]
+[ext_resource type="Texture2D" uid="uid://ly6ldnn1r6xk" path="res://assets/Link/run/frame_13_delay-0.1s.png" id="33_rrhxf"]
+[ext_resource type="Texture2D" uid="uid://dyqxngdtkos6s" path="res://assets/Link/run/frame_14_delay-0.1s.png" id="34_yhsjl"]
+[ext_resource type="Texture2D" uid="uid://vpfjyga3fm6i" path="res://assets/Link/run/frame_15_delay-0.1s.png" id="35_ojlr4"]
+[ext_resource type="Texture2D" uid="uid://bj45bqtcgs4bm" path="res://assets/Link/run/frame_16_delay-0.1s.png" id="36_25jj3"]
+[ext_resource type="Texture2D" uid="uid://dp1tm21xfqgf5" path="res://assets/Link/run/frame_17_delay-0.1s.png" id="37_xh1ik"]
+[ext_resource type="Texture2D" uid="uid://coeq53rbl3ia8" path="res://assets/Link/run/frame_18_delay-0.1s.png" id="38_cbmju"]
+[ext_resource type="Script" uid="uid://dsc7mvl0k1axd" path="res://player.gd" id="39_player"]
+[ext_resource type="Script" uid="uid://igwsl7nuc2uf" path="res://laser.gd" id="40_laser"]
+[ext_resource type="Script" uid="uid://d308vx4003ai3" path="res://game.gd" id="41_game"]
+[ext_resource type="Texture2D" uid="uid://drb30jqlab85l" path="res://assets/Churu.png" id="42_churu"]
+
+[sub_resource type="PanoramaSkyMaterial" id="PanoramaSkyMaterial_Ice"]
+panorama = ExtResource("1_ojhys")
+energy_multiplier = 0.22
+
+[sub_resource type="Sky" id="Sky_Ice"]
+sky_material = SubResource("PanoramaSkyMaterial_Ice")
+
+[sub_resource type="Environment" id="Environment_Ice"]
+background_mode = 1
+background_color = Color(0.32156864, 1, 1, 1)
+background_energy_multiplier = 0.32
+sky = SubResource("Sky_Ice")
+ambient_light_source = 1
+ambient_light_color = Color(0.3, 0.38, 0.52, 1)
+ambient_light_energy = 0.22
+fog_light_energy = 2.0
+fog_density = 0.15
+fog_sky_affect = 0.5
+fog_depth_curve = 0.02
+volumetric_fog_density = 0.445
+volumetric_fog_albedo = Color(0.427493, 0.42749307, 0.42749307, 1)
+volumetric_fog_detail_spread = 0.5
+
+[sub_resource type="WorldBoundaryShape3D" id="WorldBoundaryShape3D_oom76"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_1p3q4"]
+shading_mode = 0
+albedo_texture = ExtResource("1_ojhys")
+uv1_scale = Vector3(100, 10, 1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_7e1c5"]
+material = SubResource("StandardMaterial3D_1p3q4")
+size = Vector3(100, 1, 10)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_oom76"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_1p3q4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_ojhys")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_1x1vw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_37vx4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_35sx6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_q3kxx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_tq1pq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_t7hg7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_xw6n8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_uqnhl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_jo5la")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_v1rna")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_0aw2f")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_4lf00")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_40bsn")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_pwyd6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_qgq1v")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_wgia7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_p5l2e")
+}],
+"loop": 1,
+"name": &"idle",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("20_6a3qi")
+}, {
+"duration": 1.0,
+"texture": ExtResource("21_g44ds")
+}, {
+"duration": 1.0,
+"texture": ExtResource("22_yt0xr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("23_2sgs5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("24_rny8u")
+}, {
+"duration": 1.0,
+"texture": ExtResource("25_8066j")
+}, {
+"duration": 1.0,
+"texture": ExtResource("26_g0ltj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("27_rmhen")
+}, {
+"duration": 1.0,
+"texture": ExtResource("28_6215d")
+}, {
+"duration": 1.0,
+"texture": ExtResource("29_02bdj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("30_jjenq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("31_m7rhu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("32_h4pqp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("33_rrhxf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("34_yhsjl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("35_ojlr4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("36_25jj3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("37_xh1ik")
+}, {
+"duration": 1.0,
+"texture": ExtResource("38_cbmju")
+}],
+"loop": 1,
+"name": &"run",
+"speed": 10.0
+}]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_2t6vp"]
+radius = 0.4423828
+height = 1.6386719
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_Churu"]
+radius = 1.7
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_EndScreen"]
+content_margin_left = 36.0
+content_margin_top = 36.0
+content_margin_right = 36.0
+content_margin_bottom = 36.0
+bg_color = Color(0.055, 0.12, 0.2, 0.96)
+border_width_left = 6
+border_width_top = 6
+border_width_right = 6
+border_width_bottom = 6
+border_color = Color(0.35, 0.82, 0.96, 1)
+corner_radius_top_left = 28
+corner_radius_top_right = 28
+corner_radius_bottom_right = 28
+corner_radius_bottom_left = 28
+
+[node name="Node3D" type="Node3D" unique_id=281116651]
+script = ExtResource("41_game")
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=645407813]
+environment = SubResource("Environment_Ice")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="." unique_id=1376720545]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D" unique_id=2067733270]
+shape = SubResource("WorldBoundaryShape3D_oom76")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="StaticBody3D" unique_id=552829215]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.5, 0)
+mesh = SubResource("BoxMesh_7e1c5")
+
+[node name="Link" type="CharacterBody3D" parent="." unique_id=520838132]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 45, 1, 0)
+script = ExtResource("39_player")
+world_limit = 999.0
+
+[node name="AnimatedSprite3D" type="AnimatedSprite3D" parent="Link" unique_id=313317568]
+billboard = 2
+sprite_frames = SubResource("SpriteFrames_oom76")
+animation = &"run"
+frame = 15
+frame_progress = 0.47163394
+
+[node name="Camera3D" type="Camera3D" parent="Link" unique_id=1401242184]
+transform = Transform3D(-0.99999994, 5.6194274e-08, -6.696973e-08, 0, 0.76604444, 0.6427876, 8.742277e-08, 0.6427876, -0.76604444, 0, 3, -5)
+current = true
+fov = 45.0
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Link" unique_id=1547489891]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.18066406, 0)
+shape = SubResource("CapsuleShape3D_2t6vp")
+
+[node name="LaserTarget" type="Node3D" parent="." unique_id=1071803665]
+script = ExtResource("40_laser")
+left_limit = -9999.0
+right_limit = 9999.0
+
+[node name="ChuruGoal" type="Area3D" parent="." unique_id=2057684365]
+collision_layer = 0
+collision_mask = 3
+
+[node name="Trigger" type="CollisionShape3D" parent="ChuruGoal" unique_id=1655559397]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
+shape = SubResource("SphereShape3D_Churu")
+
+[node name="Sprite3D" type="Sprite3D" parent="ChuruGoal" unique_id=783263586]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.5942669, 0)
+billboard = 1
+texture = ExtResource("42_churu")
+
+[node name="EndScreens" type="CanvasLayer" parent="." unique_id=228446704]
+layer = 10
+
+[node name="GameOverPanel" type="ColorRect" parent="EndScreens" unique_id=1644952057]
+visible = false
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.02, 0.035, 0.07, 0.88)
+
+[node name="Center" type="CenterContainer" parent="EndScreens/GameOverPanel" unique_id=1743587880]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Card" type="PanelContainer" parent="EndScreens/GameOverPanel/Center" unique_id=2094541939]
+custom_minimum_size = Vector2(600, 420)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_EndScreen")
+
+[node name="Content" type="VBoxContainer" parent="EndScreens/GameOverPanel/Center/Card" unique_id=2072002750]
+layout_mode = 2
+theme_override_constants/separation = 24
+alignment = 1
+
+[node name="Title" type="Label" parent="EndScreens/GameOverPanel/Center/Card/Content" unique_id=1561947070]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.65, 0.9, 1, 1)
+theme_override_font_sizes/font_size = 72
+text = "GAME OVER"
+horizontal_alignment = 1
+
+[node name="Message" type="Label" parent="EndScreens/GameOverPanel/Center/Card/Content" unique_id=1036185092]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.85, 0.91, 0.97, 1)
+theme_override_font_sizes/font_size = 36
+text = "Se acabaron las vidas."
+horizontal_alignment = 1
+
+[node name="RestartButton" type="Button" parent="EndScreens/GameOverPanel/Center/Card/Content" unique_id=383444341]
+custom_minimum_size = Vector2(520, 120)
+layout_mode = 2
+theme_override_font_sizes/font_size = 42
+text = "JUGAR DE NUEVO"
+
+[node name="WinPanel" type="ColorRect" parent="EndScreens" unique_id=2033962800]
+visible = false
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.02, 0.035, 0.07, 0.88)
+
+[node name="Center" type="CenterContainer" parent="EndScreens/WinPanel" unique_id=872379567]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Card" type="PanelContainer" parent="EndScreens/WinPanel/Center" unique_id=837890439]
+custom_minimum_size = Vector2(680, 480)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_EndScreen")
+
+[node name="Content" type="VBoxContainer" parent="EndScreens/WinPanel/Center/Card" unique_id=598297294]
+layout_mode = 2
+theme_override_constants/separation = 24
+alignment = 1
+
+[node name="Title" type="Label" parent="EndScreens/WinPanel/Center/Card/Content" unique_id=1648957666]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.65, 0.9, 1, 1)
+theme_override_font_sizes/font_size = 54
+text = "¡CHURU ENCONTRADO!"
+horizontal_alignment = 1
+
+[node name="Message" type="Label" parent="EndScreens/WinPanel/Center/Card/Content" unique_id=1997911170]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.85, 0.91, 0.97, 1)
+theme_override_font_sizes/font_size = 32
+text = "¡Llegaste al final de la pista!"
+horizontal_alignment = 1
+
+[node name="NextTrackButton" type="Button" parent="EndScreens/WinPanel/Center/Card/Content" unique_id=127199329]
+custom_minimum_size = Vector2(560, 120)
+layout_mode = 2
+theme_override_font_sizes/font_size = 42
+text = "OTRA PISTA"

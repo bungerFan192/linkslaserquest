@@ -1,0 +1,157 @@
+[gd_scene format=3 uid="uid://ccc4akwp4b42k"]
+
+[ext_resource type="Script" uid="uid://bg464byfwbhpb" path="res://menu.gd" id="1_menu"]
+[ext_resource type="Texture2D" uid="uid://drb30jqlab85l" path="res://assets/Churu.png" id="2_e5qqf"]
+[ext_resource type="Texture2D" uid="uid://vq5rdhnkqi5j" path="res://assets/Link/run/frame_00_delay-0.1s.png" id="3_7bbuq"]
+[ext_resource type="Texture2D" uid="uid://coprtvvu4x2hg" path="res://assets/Link/run/frame_01_delay-0.1s.png" id="4_saq78"]
+[ext_resource type="Texture2D" uid="uid://0gvxsn0s6054" path="res://assets/Link/run/frame_02_delay-0.1s.png" id="5_8uw0o"]
+[ext_resource type="Texture2D" uid="uid://df5ahloihpcjw" path="res://assets/Link/run/frame_03_delay-0.1s.png" id="6_ql5ya"]
+[ext_resource type="Texture2D" uid="uid://bk5gkxulgeqyy" path="res://assets/Link/run/frame_04_delay-0.1s.png" id="7_ka3nr"]
+[ext_resource type="Texture2D" uid="uid://1xeqn8fjimaq" path="res://assets/Link/run/frame_05_delay-0.1s.png" id="8_48knj"]
+[ext_resource type="Texture2D" uid="uid://b0x1klh1wfyib" path="res://assets/Link/run/frame_06_delay-0.1s.png" id="9_m2y5l"]
+[ext_resource type="Texture2D" uid="uid://5mxcwjxkht5x" path="res://assets/Link/run/frame_07_delay-0.1s.png" id="10_imjy1"]
+[ext_resource type="Texture2D" uid="uid://7xqaorp3pbfa" path="res://assets/Link/run/frame_08_delay-0.1s.png" id="11_u5051"]
+[ext_resource type="Texture2D" uid="uid://5b7evsyedqjw" path="res://assets/Link/run/frame_09_delay-0.1s.png" id="12_v2sba"]
+[ext_resource type="Texture2D" uid="uid://blno6wfostbxl" path="res://assets/Link/run/frame_10_delay-0.1s.png" id="13_ai24q"]
+[ext_resource type="Texture2D" uid="uid://op5ae2k1enhq" path="res://assets/Link/run/frame_11_delay-0.1s.png" id="14_qby1g"]
+[ext_resource type="Texture2D" uid="uid://bh0x26w808xyo" path="res://assets/Link/run/frame_12_delay-0.1s.png" id="15_04soa"]
+[ext_resource type="Texture2D" uid="uid://ly6ldnn1r6xk" path="res://assets/Link/run/frame_13_delay-0.1s.png" id="16_u6vjd"]
+[ext_resource type="Texture2D" uid="uid://dyqxngdtkos6s" path="res://assets/Link/run/frame_14_delay-0.1s.png" id="17_swr0i"]
+[ext_resource type="Texture2D" uid="uid://vpfjyga3fm6i" path="res://assets/Link/run/frame_15_delay-0.1s.png" id="18_2urq5"]
+[ext_resource type="Texture2D" uid="uid://bj45bqtcgs4bm" path="res://assets/Link/run/frame_16_delay-0.1s.png" id="19_ix6bv"]
+[ext_resource type="Texture2D" uid="uid://dp1tm21xfqgf5" path="res://assets/Link/run/frame_17_delay-0.1s.png" id="20_2kjvi"]
+[ext_resource type="Texture2D" uid="uid://coeq53rbl3ia8" path="res://assets/Link/run/frame_18_delay-0.1s.png" id="21_kvjq3"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_oom76"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("3_7bbuq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_saq78")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_8uw0o")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_ql5ya")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_ka3nr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_48knj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_m2y5l")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_imjy1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_u5051")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_v2sba")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_ai24q")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_qby1g")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_04soa")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_u6vjd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_swr0i")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_2urq5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_ix6bv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20_2kjvi")
+}, {
+"duration": 1.0,
+"texture": ExtResource("21_kvjq3")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[node name="MainMenu" type="Control" unique_id=74846919]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_menu")
+
+[node name="Background" type="ColorRect" parent="." unique_id=974688646]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.035, 0.08, 0.16, 1)
+
+[node name="Center" type="CenterContainer" parent="Background" unique_id=993864213]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBox" type="VBoxContainer" parent="Background/Center" unique_id=365487486]
+layout_mode = 2
+theme_override_constants/separation = 54
+
+[node name="Title" type="Label" parent="Background/Center/VBox" unique_id=433253885]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.55, 0.9, 1, 1)
+theme_override_font_sizes/font_size = 81
+text = "LINK'S
+LASER QUEST"
+horizontal_alignment = 1
+
+[node name="Subtitle" type="Label" parent="Background/Center/VBox" unique_id=1405094794]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.83, 0.9, 0.96, 1)
+theme_override_font_sizes/font_size = 39
+text = "Guía el láser. Link lo seguirá.
+¡Cuidado con el hielo!"
+horizontal_alignment = 1
+
+[node name="StartButton" type="Button" parent="Background/Center/VBox" unique_id=393080892]
+custom_minimum_size = Vector2(570, 174)
+layout_mode = 2
+theme_override_font_sizes/font_size = 63
+text = "JUGAR"
+
+[node name="Footer" type="Label" parent="Background/Center/VBox" unique_id=1635761520]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.55, 0.68, 0.78, 1)
+theme_override_font_sizes/font_size = 33
+text = "Arrastra para apuntar el láser"
+horizontal_alignment = 1
+
+[node name="Churu" type="Sprite2D" parent="." unique_id=1884403689]
+position = Vector2(603, 1479.0001)
+scale = Vector2(1.311, 1.479)
+texture = ExtResource("2_e5qqf")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1073354086]
+position = Vector2(105, 1329)
+scale = Vector2(3, 3)
+sprite_frames = SubResource("SpriteFrames_oom76")
