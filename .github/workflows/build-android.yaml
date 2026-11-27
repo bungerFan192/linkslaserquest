@@ -1,4 +1,4 @@
-name: Build Godot for iOS
+name: Build Unsigned IPA for Godot iOS
 
 on:
   workflow_dispatch:
@@ -11,10 +11,10 @@ env:
   PROJECT_PATH: "."
   PRESET_NAME: "iOS"
   EXPORT_DIR: "build/ios"
-  SCHEME_NAME: "LinkLaserQuest"
+  APP_NAME: "MiJuego"
 
 jobs:
-  build-ios:
+  build-unsigned-ipa:
     runs-on: macos-latest
     steps:
       - name: Checkout repository
@@ -27,7 +27,7 @@ jobs:
           path: |
             /tmp/godot
             ~/Library/Application Support/Godot/export_templates/${{ env.GODOT_VERSION }}.${{ env.GODOT_RELEASE }}
-          key: godot-ios-${{ env.GODOT_VERSION }}-${{ env.GODOT_RELEASE }}
+          key: godot-ios-${{ env.GODOT_VERSION }}-${{ env.GODOT_RELEASE }}-v4
 
       - name: Install Godot and Export Templates
         if: steps.cache-godot.outputs.cache-hit != 'true'
@@ -42,20 +42,15 @@ jobs:
           GODOT_ZIP="Godot_v${{ env.GODOT_VERSION }}-${{ env.GODOT_RELEASE }}_macos.universal.zip"
           TEMPLATES_TPZ="Godot_v${{ env.GODOT_VERSION }}-${{ env.GODOT_RELEASE }}_export_templates.tpz"
 
-          curl -sSL "$BASE_URL/$GODOT_ZIP" -o /tmp/godot/godot.zip
+          curl -fsSL "$BASE_URL/$GODOT_ZIP" -o /tmp/godot/godot.zip
           unzip -q /tmp/godot/godot.zip -d /tmp/godot/app
 
-          GODOT_BIN=$(find /tmp/godot/app -type f \( -name "Godot*" -o -path "*/Contents/MacOS/*" \) | head -n 1)
-          if [ -z "${GODOT_BIN:-}" ]; then
-            echo "Contenido extraído en /tmp/godot/app:"
-            find /tmp/godot/app -maxdepth 4
-            exit 1
-          fi
-
+          GODOT_BIN=$(find /tmp/godot/app -type f -path "*/Contents/MacOS/*" | head -n 1)
+          test -n "${GODOT_BIN:-}"
           chmod +x "$GODOT_BIN"
           echo "GODOT_BIN=$GODOT_BIN" >> "$GITHUB_ENV"
 
-          curl -sSL "$BASE_URL/$TEMPLATES_TPZ" -o /tmp/godot/templates.tpz
+          curl -fsSL "$BASE_URL/$TEMPLATES_TPZ" -o /tmp/godot/templates.tpz
           unzip -q /tmp/godot/templates.tpz -d /tmp/godot/templates_extracted
           mv /tmp/godot/templates_extracted/templates/* "$TEMPLATES_DIR/"
 
@@ -64,26 +59,47 @@ jobs:
         run: |
           set -euo pipefail
           mkdir -p "${{ env.EXPORT_DIR }}"
-          "$GODOT_BIN" --headless --path "${{ env.PROJECT_PATH }}" --export-release "${{ env.PRESET_NAME }}" "${{ env.EXPORT_DIR }}/${{ env.SCHEME_NAME }}.ipa"
+          "$GODOT_BIN" --headless --path "${{ env.PROJECT_PATH }}" --export-release "${{ env.PRESET_NAME }}" "${{ env.EXPORT_DIR }}/${{ env.APP_NAME }}.xcodeproj"
 
-      - name: Build with xcodebuild (unsigned check)
+      - name: Build unsigned .app with xcodebuild
         shell: bash
         run: |
           set -euo pipefail
           XCODEPROJ=$(find "${{ env.EXPORT_DIR }}" -maxdepth 2 -name "*.xcodeproj" | head -n 1)
+          SCHEME=$(xcodebuild -list -json -project "$XCODEPROJ" | python3 -c 'import sys, json; d=json.load(sys.stdin)["project"]; print((d.get("schemes") or [""])[0])')
+          test -n "$SCHEME"
+
           xcodebuild \
             -project "$XCODEPROJ" \
-            -scheme "${{ env.SCHEME_NAME }}" \
+            -scheme "$SCHEME" \
             -configuration Release \
             -sdk iphoneos \
             -destination "generic/platform=iOS" \
             -derivedDataPath "${{ env.EXPORT_DIR }}/DerivedData" \
             build \
-            CODE_SIGNING_ALLOWED=NO
+            CODE_SIGNING_ALLOWED=NO \
+            CODE_SIGNING_REQUIRED=NO \
+            CODE_SIGN_IDENTITY=""
 
-      - name: Upload iOS Build Artifact
+      - name: Package .app into unsigned .ipa
+        shell: bash
+        run: |
+          set -euo pipefail
+          BUILT_APP=$(find "${{ env.EXPORT_DIR }}/DerivedData/Build/Products/Release-iphoneos" -maxdepth 1 -name "*.app" | head -n 1)
+          test -n "$BUILT_APP"
+
+          IPA_STAGE="$RUNNER_TEMP/ipa_stage"
+          IPA_OUT="${{ env.EXPORT_DIR }}/${{ env.APP_NAME }}-unsigned.ipa"
+          rm -rf "$IPA_STAGE"
+          mkdir -p "$IPA_STAGE/Payload"
+          cp -R "$BUILT_APP" "$IPA_STAGE/Payload/"
+
+          (cd "$IPA_STAGE" && zip -qry "$OLDPWD/$IPA_OUT" Payload)
+          ls -lh "$IPA_OUT"
+
+      - name: Upload unsigned IPA artifact
         uses: actions/upload-artifact@v4
         with:
-          name: godot-ios-build
-          path: ${{ env.EXPORT_DIR }}
+          name: godot-ios-unsigned-ipa
+          path: ${{ env.EXPORT_DIR }}/${{ env.APP_NAME }}-unsigned.ipa
           retention-days: 7
