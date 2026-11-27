@@ -34,7 +34,7 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          mkdir -p /tmp/godot
+          mkdir -p /tmp/godot/app
           TEMPLATES_DIR="$HOME/Library/Application Support/Godot/export_templates/${{ env.GODOT_VERSION }}.${{ env.GODOT_RELEASE }}"
           mkdir -p "$TEMPLATES_DIR"
 
@@ -44,7 +44,14 @@ jobs:
 
           curl -sSL "$BASE_URL/$GODOT_ZIP" -o /tmp/godot/godot.zip
           unzip -q /tmp/godot/godot.zip -d /tmp/godot/app
-          GODOT_BIN=$(find /tmp/godot/app -maxdepth 3 -type f -perm +111 -name "Godot*" | head -n 1)
+
+          GODOT_BIN=$(find /tmp/godot/app -type f \( -name "Godot*" -o -path "*/Contents/MacOS/*" \) | head -n 1)
+          if [ -z "${GODOT_BIN:-}" ]; then
+            echo "Contenido extraído en /tmp/godot/app:"
+            find /tmp/godot/app -maxdepth 4
+            exit 1
+          fi
+
           chmod +x "$GODOT_BIN"
           echo "GODOT_BIN=$GODOT_BIN" >> "$GITHUB_ENV"
 
