@@ -6,12 +6,12 @@ on:
     branches: [ main ]
 
 env:
-  GODOT_VERSION: "4.6.3"
+  GODOT_VERSION: "4.7.2"
   GODOT_RELEASE: "stable"
   PROJECT_PATH: "."
   PRESET_NAME: "iOS"
   EXPORT_DIR: "build/ios"
-  SCHEME_NAME: "MiJuego"
+  SCHEME_NAME: "LinkLaserQuest"
 
 jobs:
   build-ios:
