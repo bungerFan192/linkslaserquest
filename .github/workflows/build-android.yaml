@@ -3,7 +3,7 @@ name: Build Godot for iOS
 on:
   workflow_dispatch:
   push:
-    branches: [ main ]
+    branches: [ master ]
 
 env:
   GODOT_VERSION: "4.7.2"
